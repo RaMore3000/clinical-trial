@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+clinical_trial.db
+data/raw/*.csv
+reports/*.pdf
+reports/*.png
+logs/*.log
+.DS_Store

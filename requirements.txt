@@ -1,0 +1,6 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+matplotlib>=3.8
+sqlalchemy>=2.0
+reportlab>=4.2
